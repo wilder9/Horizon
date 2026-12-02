@@ -1,8 +1,8 @@
 {
   "ai": {
-    "provider": "openai",
+    "provider": "deepseek",
     "model": "deepseek-chat",
-    "base_url": "https://api.deepseek.com/v1",
+    "base_url": "https://api.deepseek.com",
     "api_key_env": "DEEPSEEK_API_KEY",
     "temperature": 0.3,
     "max_tokens": 1024,
@@ -18,15 +18,15 @@
     "default_profile": "tech-news",
     "profile_settings": {
       "tech-news": {
-        "threshold": 0.0,
+        "threshold": 7.0,
         "topic_dedup": true
       },
       "tech-blog": {
-        "threshold": 0.0,
+        "threshold": 4.0,
         "topic_dedup": false
       },
       "finance-news": {
-        "threshold": 0.0,
+        "threshold": 7.0,
         "topic_dedup": true
       }
     }
@@ -40,6 +40,14 @@
       "profile": "tech-news"
     },
     "rss": [
+      {
+        "name": "财联社电报",
+        "url": "https://rsshub.ktachibana.party/cls/telegraph",
+        "enabled": true,
+        "category": "a-share-flash",
+        "profile": "finance-news",
+        "content_extractor": "trafilatura"
+      },
       {
         "name": "华尔街见闻",
         "url": "https://dedicated.wallstreetcn.com/rss.xml",
@@ -57,11 +65,19 @@
         "content_extractor": "trafilatura"
       },
       {
-        "name": "钛媒体",
-        "url": "https://www.tmtpost.com/rss.xml",
+        "name": "Readhub",
+        "url": "https://readhub.cn/rss",
         "enabled": true,
-        "category": "tech-finance",
-        "profile": "finance-news",
+        "category": "cn-tech-aggregate",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Techmeme",
+        "url": "https://www.techmeme.com/feed.xml",
+        "enabled": true,
+        "category": "global-tech-radar",
+        "profile": "tech-news",
         "content_extractor": "trafilatura"
       },
       {
@@ -81,11 +97,19 @@
         "content_extractor": "trafilatura"
       },
       {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/feed/",
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/feed",
         "enabled": true,
-        "category": "tech-industry",
+        "category": "cn-tech",
         "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Lobsters",
+        "url": "https://lobste.rs/rss",
+        "enabled": true,
+        "category": "dev-community",
+        "profile": "tech-blog",
         "content_extractor": "trafilatura"
       },
       {
@@ -93,14 +117,6 @@
         "url": "https://simonwillison.net/atom/everything/",
         "enabled": true,
         "category": "ai-tools",
-        "profile": "tech-blog",
-        "content_extractor": "trafilatura"
-      },
-      {
-        "name": "SemiAnalysis",
-        "url": "https://semianalysis.com/feed/",
-        "enabled": true,
-        "category": "semiconductor",
         "profile": "tech-blog",
         "content_extractor": "trafilatura"
       }
