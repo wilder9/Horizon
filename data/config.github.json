@@ -185,8 +185,45 @@
         "content_extractor": "trafilatura"
       }
     ],
-    "reddit": [],
-    "telegram": []
+    "reddit": {
+      "enabled": false,
+      "subreddits": [
+        {
+          "subreddit": "MachineLearning",
+          "enabled": true,
+          "sort": "hot",
+          "time_filter": "day",
+          "fetch_limit": 10,
+          "min_score": 60,
+          "profile": "tech-news"
+        },
+        {
+          "subreddit": "LocalLLaMA",
+          "enabled": true,
+          "sort": "hot",
+          "time_filter": "day",
+          "fetch_limit": 10,
+          "min_score": 60,
+          "profile": "tech-news"
+        }
+      ],
+      "users": [],
+      "fetch_comments": 10
+    },
+    "telegram": {
+      "enabled": false,
+      "channels": [
+        {
+          "channel": "zaihuapd",
+          "enabled": true,
+          "fetch_limit": 20,
+          "profile": [
+            "tech-news",
+            "finance-news"
+          ]
+        }
+      ]
+    }
   },
   "collection": {
     "time_window_hours": 24
