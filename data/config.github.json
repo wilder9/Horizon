@@ -1,6 +1,6 @@
 {
   "ai": {
-    "provider": "deepseek",
+    "provider": "openai",
     "model": "deepseek-chat",
     "base_url": "https://api.deepseek.com/v1",
     "api_key_env": "DEEPSEEK_API_KEY",
@@ -11,7 +11,7 @@
       "zh"
     ],
     "analysis_concurrency": 3,
-    "enrichment_concurrency": 2
+    "enrichment_concurrency": 3
   },
   "processing": {
     "profiles_dir": "profiles",
